@@ -93,3 +93,161 @@ GPS Satellites
       |
       v
  Live Dashboard
+ ```
+## 📦 Project Modules
+
+### 1. Raspberry Pi Configuration
+
+- Headless Raspberry Pi OS installation.
+- Wi-Fi and SSH configuration.
+- Network IP scanning.
+- Static IP configuration.
+- Remote desktop access.
+
+### 2. GPS Hardware Integration
+
+- GPS receiver testing.
+- USB-to-UART interfacing.
+- Serial communication configuration.
+- NMEA data acquisition.
+
+### 3. GPSD Configuration
+
+- GPSD installation and configuration.
+- GPS data monitoring.
+- Automatic GPSD startup during boot.
+
+### 4. Python GPS Data Processing
+
+- Raw GPS data acquisition.
+- Latitude and longitude extraction.
+- Vehicle speed and altitude extraction.
+- GPS timestamp processing.
+- Reverse geocoding.
+
+### 5. IoT Cloud Integration
+
+- Initial State data streaming.
+- Ubidots cloud integration.
+- GPS telemetry transmission.
+- Live dashboard configuration.
+
+### 6. Software Optimisation
+
+- Modular Python programming.
+- Improved error handling.
+- GPSD reconnection logic.
+- Speed unit conversion.
+- Reduced reverse-geocoding frequency.
+- Structured application logging.
+
+## 📁 Repository Structure
+
+```text
+IoT-GPS-Vehicle-Tracking/
+│
+├── docs/
+│   └── Technical documentation and implementation notes
+│
+├── hardware/
+│   └── Hardware requirements, circuit diagrams, and wiring
+│
+├── software/
+│   └── Python source code and cloud integrations
+│
+├── config/
+│   └── GPSD and automatic startup configuration examples
+│
+├── tests/
+│   └── GPS data and coordinate-processing tests
+│
+├── screenshots/
+│   └── Hardware demonstrations, terminal outputs,
+│       and dashboard images
+│
+└── README.md
+```
+## ⚙️ Installation and Setup
+
+### 1. Prepare Raspberry Pi
+
+- Install Raspberry Pi OS.
+- Configure Wi-Fi and SSH.
+- Connect remotely using SSH or PuTTY.
+
+### 2. Install GPSD
+
+Install the GPSD service and its client utilities on Raspberry Pi OS.
+
+### 3. Connect GPS Hardware
+
+Connect the GPS receiver using the appropriate USB-to-UART interface and verify serial communication.
+
+### 4. Install Python Dependencies
+
+Install the required Python libraries using the project's requirements file.
+
+```bash
+pip install -r software/requirements.txt
+```
+### 5. Configure Cloud Credentials
+
+Configure the required cloud account credentials through environment variables.
+
+**Important:** Do not commit private credentials, API tokens, or passwords to GitHub.
+
+### 6. Run GPS Tracking Application
+
+Execute the selected GPS tracking script after confirming GPSD is running and receiving valid positioning data.
+
+## 📊 Expected Output
+
+The application is designed to collect and transmit the following information:
+
+| Parameter | Description |
+|---|---|
+| Latitude | Vehicle's geographical latitude |
+| Longitude | Vehicle's geographical longitude |
+| Vehicle Speed | Current vehicle speed |
+| Altitude | GPS-derived altitude |
+| GPS Timestamp | Date and time from GPS data |
+| Geographical Address | Human-readable location obtained through reverse geocoding |
+
+## 🎯 Learning Outcomes
+
+This project demonstrates practical experience in:
+
+- Embedded Linux and Raspberry Pi configuration.
+- GPS hardware integration and serial communication.
+- Python programming and data processing.
+- GPSD and NMEA data handling.
+- IoT architecture and cloud connectivity.
+- Network configuration and remote system administration.
+- Real-time telemetry and dashboard visualisation.
+- Software optimisation and troubleshooting.
+
+## 🚀 Future Improvements
+
+- GPS signal-loss detection.
+- Vehicle movement and idle detection.
+- Improved telemetry buffering during internet outages.
+- Background reverse geocoding.
+- Automated system health monitoring.
+- Enhanced dashboard visualisation.
+- Long-term tracking data storage and analysis.
+
+## 📌 Project Status
+
+Development documentation and implementation are being organised into modular hardware, software, and testing sections.
+
+## 👨‍💻 Author
+
+Developed as an embedded systems and IoT engineering project.
+
+## 📝 Note
+
+This repository is intended for educational and engineering development purposes.
+
+Hardware configurations and software implementations may require adjustments depending on the Raspberry Pi OS version, GPS receiver, and cloud platform.
+
+ 
